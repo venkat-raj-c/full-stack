@@ -1,0 +1,11 @@
+.contact-page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  margin-bottom: auto;
+  width: 100%;
+}
+
+.contact-content {
+  flex: 1;
+}

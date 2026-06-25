@@ -1,0 +1,20 @@
+.footer{
+    background-color:bisque;
+    height: 35vh;
+    text-align: center;
+    margin:auto;
+}
+.hea{
+    padding-top: 70px;
+    margin-top:0;
+    margin-bottom: 30px;
+}
+.para{
+    padding-bottom: 0px;
+    margin-bottom:0;
+    margin-top: 20px;
+
+}
+.foote {
+  width: 100vw;
+}

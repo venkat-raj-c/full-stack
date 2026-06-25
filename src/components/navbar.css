@@ -1,0 +1,21 @@
+.navbar {
+    text-align: center;
+    height: 105px;
+    background-color: #078bb7;
+    width: 100%;
+   margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;    
+    padding-bottom: 20px;
+     margin-top:0;
+}
+.navbar.h1{
+   text-align: center;
+    font-size: 40px;
+    margin-top:0;
+    padding-bottom: 20px;
+}
+
+
